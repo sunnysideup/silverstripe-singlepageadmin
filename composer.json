@@ -1,32 +1,32 @@
 {
-    "name": "littlegiant/silverstripe-singlepageadmin",
-    "type": "silverstripe-vendormodule",
-    "description": "Single page administration via a LeftAndMain like interface",
-    "license": "MIT",
-    "authors": [
-        {
-            "name": "Stevie Mayhew",
-            "email": "stevie@stevie.co.nz",
-            "role": "Developer"
-        },
-        {
-            "name": "Ryan Potter",
-            "email": "ryan.potter@littlegiant.co.nz",
-            "role": "Developer"
-        },
-        {
-            "name": "Damian Mooyman",
-            "email": "damian.mooyman@isobar.com",
-            "role": "Developer"
-        }
-    ],
-    "minimum-stability": "dev",
-    "require": {
-        "silverstripe/cms": "^4.0"
+  "name": "littlegiant/silverstripe-singlepageadmin",
+  "type": "silverstripe-vendormodule",
+  "description": "Single page administration via a LeftAndMain like interface",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Stevie Mayhew",
+      "email": "stevie@stevie.co.nz",
+      "role": "Developer"
     },
-    "autoload": {
-        "psr-4": {
-            "LittleGiant\\SinglePageAdmin\\": "src/"
-        }
+    {
+      "name": "Ryan Potter",
+      "email": "ryan.potter@littlegiant.co.nz",
+      "role": "Developer"
+    },
+    {
+      "name": "Damian Mooyman",
+      "email": "damian.mooyman@isobar.com",
+      "role": "Developer"
     }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "silverstripe/cms": "^4.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "LittleGiant\\SinglePageAdmin\\": "src/"
+    }
+  }
 }
